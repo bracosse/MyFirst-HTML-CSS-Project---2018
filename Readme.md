@@ -1,1 +1,1 @@
-Basic of HTML and CSS, done while learning front-end basics in 2018
+Basic of HTML, CSS and Javascript, done while learning front-end basics in 2018

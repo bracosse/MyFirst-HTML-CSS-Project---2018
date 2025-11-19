@@ -265,5 +265,20 @@
     </div>
   </div>
 </div>
+<script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bxslider/4.2.15/jquery.bxslider.min.js"></script>
+    <script>
+      $(function(){
+        if ($('.bxslider').length) {
+          $('.bxslider').bxSlider({
+            auto: true,
+            pause: 3000,
+            adaptiveHeight: true,
+            controls: true,
+            pager: true
+          });
+        }
+      });
+    </script>
 </body>
 </html>
